@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+build/
+backend/uploads/events/*
+backend/uploads/templates/*
+backend/uploads/certificates/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store
